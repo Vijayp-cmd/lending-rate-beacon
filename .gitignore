@@ -1,9 +1,5 @@
 .env
 *.env
-secrets/
-private/
-subscribers*.csv
-subscribers*.xlsx
 *.key
 *.pem
 __pycache__/
