@@ -1,0 +1,79 @@
+{
+  "generated_utc": "2026-12-31T01:15:18.669335+00:00",
+  "spread_bps": null,
+  "spread_date_aligned": true,
+  "curve_10y_2y_bps": null,
+  "series": {
+    "MORTGAGE30US": {
+      "label": "30Y fixed mortgage (Freddie Mac PMMS)",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    "MORTGAGE15US": {
+      "label": "15Y fixed mortgage (Freddie Mac PMMS)",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/MORTGAGE15US"
+    },
+    "DGS10": {
+      "label": "10Y Treasury",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    "DGS2": {
+      "label": "2Y Treasury",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    "DFII10": {
+      "label": "10Y real yield (TIPS)",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/DFII10"
+    },
+    "T10YIE": {
+      "label": "10Y breakeven inflation",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/T10YIE"
+    },
+    "CPIAUCSL": {
+      "label": "CPI index SA (BLS)",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+    },
+    "CPILFESL": {
+      "label": "Core CPI index SA (BLS)",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/CPILFESL"
+    },
+    "PCEPILFE": {
+      "label": "Core PCE index (BEA)",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/PCEPILFE"
+    },
+    "SOFR": {
+      "label": "SOFR",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/SOFR"
+    },
+    "DPRIME": {
+      "label": "Prime rate",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/DPRIME"
+    },
+    "DFEDTARU": {
+      "label": "Fed funds target upper bound",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/DFEDTARU"
+    },
+    "UNRATE": {
+      "label": "Unemployment rate (BLS)",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/UNRATE"
+    },
+    "ICSA": {
+      "label": "Initial jobless claims SA",
+      "error": "The read operation timed out",
+      "source_url": "https://fred.stlouisfed.org/series/ICSA"
+    }
+  },
+  "last_3_raw_rows": {}
+}
